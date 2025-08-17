@@ -1,0 +1,29 @@
+Basic SQL
+
+Total number of claims submitted by patients.
+
+Total payments made by each insurance company.
+
+Count of approved vs rejected claims.
+
+Average claim amount per specialty.
+
+Intermediate SQL
+
+Join Claims & Payments → find payment variance (claim_amount - paid_amount).
+
+Find top 5 hospitals by revenue (sum of paid_amount).
+
+Monthly trend of claim submissions.
+
+Patient demographics analysis (e.g., claims by age group or gender).
+
+Advanced SQL
+
+Detect anomalies: claims where paid_amount is much lower than claim_amount.
+
+Window functions: cumulative payments by date.
+
+Rank hospitals by claim approval rate.
+
+Claims processing time (DATEDIFF between claim_date & payment_date).
